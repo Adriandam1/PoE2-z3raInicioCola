@@ -2,12 +2,6 @@
 
 Herramienta desarrollada en **AutoHotkey** para automatizar los clics durante el inicio de la cola de conexión de Path of Exile 2.
 
-
-<img width="313" height="313" alt="emblema z3ra para iconos pequeña" src="https://github.com/user-attachments/assets/399e1d56-1283-429c-8157-f913700e5a2c" />
-
-<br>
-<br>
-
 ## Descarga
 
 Puedes descargar la última versión de Z3RA desde la sección [Releases](../../releases).
