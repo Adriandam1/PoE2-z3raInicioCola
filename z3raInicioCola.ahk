@@ -42,7 +42,7 @@ Gui, Font, s9 Bold cD5AD72, Segoe UI
 Gui, Add, Text, x20 y350 w130 h22 Center, F6 - ACTIVAR
 Gui, Add, Text, x150 y350 w130 h22 Center, F7 - DETENER
 Gui, Font, s8 c666666, Segoe UI
-Gui, Add, Text, x20 y390 w260 h20 Center, POE2 z3raInicioCola  |  v1.0
+Gui, Add, Text, x20 y390 w260 h20 Center, POE2 z3raInicioCola  |  v1.0.1
 Gui, Show, x20 y20 w300 h425, POE2 z3raInicioCola
 
 OnMessage(0x201, "MoverVentana")
@@ -160,7 +160,7 @@ return
 
 ; ==========================================
 ; POE2 Script inicio cola
-; Version: 1.0
+; Version: 1.0.1
 ; Developer: Z3RA
 ; LinkedIn: https://www.linkedin.com/in/adrian-abeijon-carbajo-00609b34b/
 ; ==========================================
