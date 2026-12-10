@@ -34,9 +34,9 @@ Gui, Add, Text, x20 y185 w260 h20 Center, CONFIGURACION
 Gui, Font, s9 cCCCCCC, Segoe UI
 Gui, Add, Text, x20 y215 w260 h22 vTextoIntervalo Center cD5AD72, % "INTERVALO ACTUAL: " intervalo " ms"
 Gui, Font, s11 cFFFFFF, Segoe UI
-Gui, Add, Edit, x65 y245 w190 h30 vNuevoIntervalo Center c000000, 500
+Gui, Add, Edit, x55 y245 w190 h30 vNuevoIntervalo Center c000000, 500
 Gui, Font, s9 Bold c191B20, Segoe UI
-Gui, Add, Button, x65 y285 w190 h32 gAplicarIntervalo, APLICAR CAMBIOS
+Gui, Add, Button, x55 y285 w190 h32 gAplicarIntervalo, APLICAR CAMBIOS
 Gui, Add, Progress, x20 y335 w260 h2 Background444444 cD5AD72, 100
 Gui, Font, s9 Bold cD5AD72, Segoe UI
 Gui, Add, Text, x20 y350 w130 h22 Center, F6 - ACTIVAR
