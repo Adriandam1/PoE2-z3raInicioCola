@@ -7,7 +7,6 @@ Herramienta desarrollada en **AutoHotkey** para automatizar los clics durante el
 Puedes descargar la última versión de Z3RA desde la sección [Releases](../../releases).
 
 Descarga el archivo `.exe` para utilizar la aplicación.<br>
-Dobleclick para iniciarla.
 
 ## Captura de pantalla
 
