@@ -23,12 +23,13 @@ Dobleclick para iniciarla.
 ## Uso
 
 1. Descarga el ejecutable desde Releases.
-2. Ejecuta `POE2-z3raInicioCola.exe`.
-3. Abre Path of Exile 2 y sitúate en la pantalla correspondiente.
-4. Utiliza las teclas de acceso rápido para activar o detener el script.<br>
+2. Ejecuta `POE2-z3raInicioCola.exe`. <br>
+En caso de que aparezca una pantalla azul de windows quejandose: "Más opciones" -> "Ejecutar de todas formas".
+4. Abre Path of Exile 2 y sitúate en la pantalla correspondiente.
+5. Utiliza las teclas de acceso rápido para activar o detener el script.<br>
    --> **F6** Iniciar el script <br>
    --> **F7** Pausar el script
-5. Personaliza el tiempo entre pulsaciones indicando el tiempo en milisegundos, recuerda darle a "Aplicar cambios" para que surta efecto.
+6. Personaliza el tiempo entre pulsaciones indicando el tiempo en milisegundos, recuerda darle a "Aplicar cambios" para que surta efecto.
 
 ## Tecnologías empleadas
 
