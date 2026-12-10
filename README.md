@@ -24,7 +24,8 @@ Dobleclick para iniciarla.
 
 1. Descarga el ejecutable desde Releases.
 2. Ejecuta `POE2-z3raInicioCola.exe`. <br>
-En caso de que aparezca una pantalla azul de windows quejandose: "Más opciones" -> "Ejecutar de todas formas".
+En caso de que aparezca una pantalla azul de windows quejandose: "Más información" -> "Ejecutar de todas formas". <br>
+**No ejecutar el .exe dentro de la carpeta *Descargas* ya que Windows no le otorgará permiso.**(Mover al escritorio o a cualquier otra carpeta).
 4. Abre Path of Exile 2 y sitúate en la pantalla correspondiente.
 5. Utiliza las teclas de acceso rápido para activar o detener el script.<br>
    --> **F6** Iniciar el script <br>
