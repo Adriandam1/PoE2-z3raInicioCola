@@ -4,7 +4,7 @@ Herramienta desarrollada en **AutoHotkey** para automatizar los clics durante el
 
 ## Descarga
 
-Puedes descargar la última versión de Z3RA desde la sección [Releases](../../releases).
+Puedes descargar la última versión de z3raInicioCola desde la sección [Releases](../../releases).
 
 Descarga el archivo `.exe` para utilizar la aplicación.<br>
 
